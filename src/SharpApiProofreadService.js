@@ -1,4 +1,5 @@
-const { SharpApiCoreService, SharpApiJobTypeEnum } = require('@sharpapi/sharpapi-node-core');
+const { SharpApiCoreService } = require('@sharpapi/sharpapi-node-core');
+const { name, version } = require('../package.json');
 
 /**
  * Service for proofreading text using SharpAPI.com
@@ -10,7 +11,7 @@ class SharpApiProofreadService extends SharpApiCoreService {
    * @param {string} [apiBaseUrl='https://sharpapi.com/api/v1'] - API base URL
    */
   constructor(apiKey, apiBaseUrl = 'https://sharpapi.com/api/v1') {
-    super(apiKey, apiBaseUrl, '@sharpapi/sharpapi-node-proofread/1.0.1');
+    super(apiKey, apiBaseUrl, `${name}/${version}`);
   }
 
   /**
@@ -21,7 +22,7 @@ class SharpApiProofreadService extends SharpApiCoreService {
    */
   async proofread(text) {
     const data = { content: text };
-    const response = await this.makeRequest('POST', SharpApiJobTypeEnum.CONTENT_PROOFREAD.url, data);
+    const response = await this.makeRequest('POST', '/content/proofread', data);
     return this.parseStatusUrl(response);
   }
 }
