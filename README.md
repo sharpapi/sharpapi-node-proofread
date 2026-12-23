@@ -9,6 +9,8 @@
 
 **SharpAPI Proofreader** checks your text for grammar, spelling, and punctuation issues and returns the corrected text.
 
+Learn more about the [Proofread & Grammar Checker API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/proofread-grammar-checker) on SharpAPI.com.
+
 ---
 
 ## 📋 Table of Contents
@@ -145,6 +147,12 @@ API errors throw `SharpApiError` (from `@sharpapi/sharpapi-node-core`) with `sta
 - [@sharpapi/sharpapi-node-paraphrase](https://www.npmjs.com/package/@sharpapi/sharpapi-node-paraphrase)
 - [@sharpapi/sharpapi-node-translate](https://www.npmjs.com/package/@sharpapi/sharpapi-node-translate)
 - [@sharpapi/sharpapi-node-summarize-text](https://www.npmjs.com/package/@sharpapi/sharpapi-node-summarize-text)
+
+Related APIs on SharpAPI.com:
+
+- [Paraphrase Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/paraphrase-text)
+- [Summarize Text API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/summarize-text)
+- [Advanced Text Translator API](https://sharpapi.com/en/catalog/ai/content-marketing-automation/advanced-text-translator)
 
 ---
 
